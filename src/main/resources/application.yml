@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: Users-Management
+server:
+  port: 8080
